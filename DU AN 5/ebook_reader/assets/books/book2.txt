@@ -1,0 +1,6 @@
+Bài thử sách 2
+
+Chương 2
+Đây là nội dung ví dụ cho cuốn sách 1.
+Tiếp tục thêm nhiều dòng để đủ vài trang.
+...
